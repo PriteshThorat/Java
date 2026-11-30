@@ -18,6 +18,7 @@
 *.jar
 
 # Database files
+*.txt
 *.csv
 *.json
 *.xml
